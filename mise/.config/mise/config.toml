@@ -1,8 +1,24 @@
 [tools]
-amp = "latest"
-atuin = "latest"
-elixir = { version = "latest", install_env = { MIX_HOME = "~/.mix" } }
-erlang = "latest"
-helix = "latest"
-lazyssh = "latest"
-superhtml = "latest"
+# guava-specific (kept from existing config)
+"aqua:oberblastmeister/trashy" = "latest"
+claude = "latest"
+codex = "latest"
+node = "26.7.0"
+
+# mirrored from pi4
+bat = "latest"
+btop = "1.4.7"
+elixir = "1.20.3-otp-27"
+erlang = "27"
+go = "latest"
+lazyjournal = "latest"
+lsd = "latest"
+
+# tools referenced by aliases
+just = "latest"
+fzf = "latest"
+fd = "latest"
+ripgrep = "latest"
+lazydocker = "latest"
+gh = "latest"
+opencode = "latest"

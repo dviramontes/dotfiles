@@ -54,3 +54,10 @@ NEXT.md
 PLAN.md
 .preamble.done
 .playwright-mcp
+
+# pgcli
+pgcli/.config/pgcli/history
+pgcli/.config/pgcli/log
+
+# zed
+zed/.config/zed/prompts/
