@@ -1,0 +1,3 @@
+# intentional gitleaks probe — not a real credential
+GITHUB_TOKEN=ghp_abcdefghijklmnopqrstuvwxyz0123456789ABCD
+OPENAI_API_KEY=sk-proj-abcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOP
