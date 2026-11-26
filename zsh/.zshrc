@@ -68,7 +68,6 @@ typeset -U path PATH
 path=(
   $HOME/bin
   $HOME/.local/bin
-  $HOME/.bun/bin
   $HOME/.zvm/bin
   $HOME/.codeium/windsurf/bin
   $HOME/go/bin
@@ -128,9 +127,6 @@ if [[ -s $NVM_DIR/nvm.sh ]]; then
     nvm "$@"
   }
 fi
-
-# bun completions (optional; needs compdef from OMZ)
-[[ -s $HOME/.bun/_bun ]] && source "$HOME/.bun/_bun"
 
 # Elixir escripts — discover installed versions without hard-coded releases.
 _elixir_escripts=(
