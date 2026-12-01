@@ -7,3 +7,6 @@ helix = "latest"
 lazyssh = "latest"
 node = "24.21.0"
 superhtml = "latest"
+
+[settings]
+minimum_release_age_excludes = ["claude", "codex", "pi"]
