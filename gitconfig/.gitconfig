@@ -6,7 +6,7 @@
 [core]
 	editor = vim
 	excludesfile = /Users/davm/.gitignore
-	pager = delta
+	pager = hunk pager
 	hooksPath = /Users/davm/.githooks
 	autocrlf = false
 [alias]
@@ -24,11 +24,11 @@
 [init]
 	defaultBranch = main
 [credential "https://github.com"]
-	helper =
-	helper = !/opt/homebrew/bin/gh auth git-credential
+	helper = 
+	helper = !/home/davm/.local/share/mise/installs/gh/2.100.0/gh_2.100.0_linux_amd64/bin/gh auth git-credential
 [credential "https://gist.github.com"]
-	helper =
-	helper = !/opt/homebrew/bin/gh auth git-credential
+	helper = 
+	helper = !/home/davm/.local/share/mise/installs/gh/2.100.0/gh_2.100.0_linux_amd64/bin/gh auth git-credential
 [push]
 	default = simple
 [rerere]

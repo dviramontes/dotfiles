@@ -134,3 +134,9 @@ gitcomain() {
 
     git checkout "$latest_commit"
 }
+
+# Update mise-managed tools (including Pi), then Pi extensions.
+update_all() {
+    mise upgrade || return $?
+    mise exec -- pi update --extensions
+}

@@ -22,3 +22,10 @@ ripgrep = "latest"
 lazydocker = "latest"
 gh = "latest"
 opencode = "latest"
+delta = "latest"
+jq = "latest"
+glow = "latest"
+1password = "latest"
+
+[settings.upgrade]
+auto_prune = false

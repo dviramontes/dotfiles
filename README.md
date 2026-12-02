@@ -72,7 +72,14 @@ With this setup, any changes you make to the .zshrc file in your dotfiles reposi
 
 ## Updating
 
-To update all packages installed by Homebrew:
+On Linux, run `stow --target="$HOME" functions` from this repository if
+`~/.functions.sh` is not already linked. The repository's `.zshrc` loads it
+automatically; if you use a separate `.zshrc`, add `source ~/.functions.sh`.
+
+Run `update_all` to upgrade mise-managed tools (including Pi) and then update
+Pi extensions. It does not update system packages.
+
+On macOS, to update all packages installed by Homebrew:
 
 ```bash
 brew update && brew upgrade
