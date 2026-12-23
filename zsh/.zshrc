@@ -43,13 +43,7 @@ precmd_functions+=(vcs_info git_ahead_behind prompt_remote_host)
 (( $+commands[direnv] )) && eval "$(direnv hook zsh)"
 
 # Editor / nvim paths
-if [[ -z $EDITOR ]]; then
-  if (( $+commands[nvim] )); then
-    export EDITOR=nvim
-  else
-    export EDITOR=vi
-  fi
-fi
+export EDITOR=vim
 export VISUAL="${VISUAL:-$EDITOR}"
 export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
 export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
@@ -114,6 +108,7 @@ HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
 setopt appendhistory
+setopt HIST_IGNORE_SPACE
 
 # nvm — PATH fallback for node when mise doesn't provide it; lazy-load nvm CLI only
 export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
